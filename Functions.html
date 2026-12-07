@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><body>
+<h2>Functional Programming</h2>
+<p id="demo"></p>
+<script> // First-class function
+const add = (a, b) => a + b; // Higher-order function
+function calculate(operation) {
+return operation(10, 20);
+} // Array methods
+let numbers = [1, 2, 3, 4, 5]; // map()
+let doubled = numbers.map(n => n * 2); // filter()
+let even = doubled.filter(n => n % 2 === 0); // reduce()
+let total = even.reduce((a, b) => a + b, 0);
+document.getElementById("demo").innerHTML ="Addition: " + calculate(add) + "<br>" +"Doubled: " + doubled + "<br>" +"Even Numbers: " + even + "<br>" +"Total: " + total;
+</script>
+</body></html>
